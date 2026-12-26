@@ -1,0 +1,6 @@
+# Compiled binaries (published via GitHub Releases)
+/gorillas
+/gorillas-win32-xp.exe
+/gorillas-win64.exe
+*.o
+*.bmp
